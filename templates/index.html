@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>AI Powered Post Office Identification</title>
+    <link rel="stylesheet" href="../static/css/style.css">
+</head>
+<body>
+
+<div class="navbar">PostFinder AI</div>
+
+<h2>AI Powered Post Office Identification</h2>
+<p>Find nearest post office when pincode mismatch occurs</p>
+
+<div class="container">
+    <div class="form-box">
+        <input type="text" id="pincode" placeholder="Enter Written Pincode">
+        <button onclick="findPostOffice()">Find Nearest Post Office</button>
+    </div>
+
+    <div id="result" style="margin-top:20px;"></div>
+
+</div>
+<script src="{{ url_for('static', filename='js/script.js') }}"></script>
+
+
+</body>
+</html>

@@ -1,0 +1,20 @@
+[
+  {
+    "name": "South Extension Post Office",
+    "pincode": "110003",
+    "lat": 28.5700,
+    "lon": 77.2190
+  },
+  {
+    "name": "Main Post Office",
+    "pincode": "110001",
+    "lat": 28.6328,
+    "lon": 77.2197
+  },
+  {
+    "name": "East Delhi Post Office",
+    "pincode": "110051",
+    "lat": 28.6412,
+    "lon": 77.2847
+  }
+]
